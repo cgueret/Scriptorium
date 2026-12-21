@@ -23,7 +23,7 @@ In addition, some general features are:
 
 ## Translating
 
-The translations for this project are managed by [WebLate](https://hosted.weblate.org/projects/scriptorium/scriptorium/)
+The translations for this project are managed by [Weblate](https://hosted.weblate.org/projects/scriptorium/scriptorium/)
 
 [![Translation status](https://hosted.weblate.org/widget/scriptorium/scriptorium/287x66-grey.png)](https://hosted.weblate.org/engage/scriptorium/)
 
