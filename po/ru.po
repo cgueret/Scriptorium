@@ -8,16 +8,18 @@ msgstr ""
 "Project-Id-Version: scriptorium\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-12-22 10:36+0000\n"
-"PO-Revision-Date: 2025-12-10 16:32+0300\n"
-"Last-Translator: Mikhail Sulim(KevinDev64) <kevindev56@yandex.ru>\n"
-"Language-Team: Russian <kevindev56@yandex.ru>\n"
+"PO-Revision-Date: 2026-11-25 12:51+0000\n"
+"Last-Translator: Mikhail Sulim <kevindev64@users.noreply.hosted.weblate.org>"
+"\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/scriptorium/"
+"scriptorium/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
-"X-Generator: Poedit 3.8\n"
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 #: data/io.github.cgueret.Scriptorium.desktop.in:2
@@ -186,7 +188,7 @@ msgstr "Бета тестирование"
 
 #: scriptorium/application.py:89
 msgid "Icon design"
-msgstr ""
+msgstr "Дизайн иконок"
 
 #. Translators: Replace "translator-credits" with your name/username,
 #. and optionally an email or URL.
