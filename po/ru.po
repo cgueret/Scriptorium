@@ -3,14 +3,15 @@
 # This file is distributed under the same license as the scriptorium package.
 # Mikhail Sulim (KevinDev64) <kevindev56@yandex.ru>, 2025.
 #
+#: scriptorium/dialogs/preferences.blp:29
 msgid ""
 msgstr ""
 "Project-Id-Version: scriptorium\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-22 10:36+0000\n"
+"POT-Creation-Date: 2026-12-21 08:39+0100\n"
 "PO-Revision-Date: 2026-11-25 12:51+0000\n"
-"Last-Translator: Mikhail Sulim <kevindev64@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Mikhail Sulim "
+"<kevindev64@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/scriptorium/"
 "scriptorium/ru/>\n"
 "Language: ru\n"
@@ -49,48 +50,9 @@ msgstr "Использовать светлую или тёмную вариац
 msgid "Design and write manuscripts"
 msgstr "Создавайте и пишите рукописи"
 
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:10
-msgid ""
-"Scriptorium is a text editor coupled with a planning tool and a publishing "
-"tool. The objective is to provide writers with a simple and complete "
-"environment to plan, write and publish e-books."
+#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:28
+msgid "Christophe Guéret"
 msgstr ""
-"Scriptorium — это текстовый редактор, объединённый с инструментом "
-"планирования и публикации. Цель — предоставить писателям простую и полную "
-"среду для планирования, написания и публикации электронных книг."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:13
-msgid "Scriptorium features are organised around three facets:"
-msgstr "Возможности Scriptorium организованы вокруг трёх аспектов:"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:15
-msgid "Plan the list of scenes and story elements of the manuscript."
-msgstr "Планируйте сцены и элементы истории рукописи."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:16
-msgid "Write the content of the scenes with a text focused editor."
-msgstr "Пишите содержимое сцен в редакторе, сфокусированном на тексте."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:17
-msgid "Publish your manuscript as an epub after previewing it."
-msgstr ""
-"Публикуйте вашу рукопись в формате ePub после предварительного просмотра."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:19
-msgid "In addition, some general features are:"
-msgstr "Кроме того, присутствуют следующие общие возможности:"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:21
-msgid "Dark mode"
-msgstr "Тёмная тема"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:22
-msgid "Versioning of scenes managed via Git"
-msgstr "Управление версиями сцен через Git"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:23
-msgid "Back-end using plain text YAML and HTML files"
-msgstr "Обработка данных внутри программы с использованием файлов YAML и HTML"
 
 #: data/io.github.cgueret.Scriptorium.metainfo.xml.in:49
 msgid "Plan the content of the manuscript"
@@ -108,87 +70,9 @@ msgstr "Пишите и реорганизуйте сцены (тёмный ре
 msgid "Preview and publish the manuscript as an epub file"
 msgstr "Просматривайте и публикуйте рукопись в файле ePub"
 
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:69
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:79
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:88
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:101
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:112
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:121
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:131
-msgid "Release description"
-msgstr "Описание версии"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:71
-msgid "Update to Gnome 49"
-msgstr "Обновление для Gnome 49"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:72
-msgid "Clamp the text editor to a usable width"
-msgstr "Настройте текстовый редактор под удобную ширину"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:81
-msgid "Fix regression in Write"
-msgstr "Исправление регрессии в разделе «Писать»"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:90
-msgid "Re-design of the interface around 3 main facets (Plan/Write/Publish)"
-msgstr ""
-"Реорганизация интерфейса вокруг 3 основных аспектов (Планировать/Писать/"
-"Публиковать)"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:91
-msgid "Plan: addition of a tool to set the book cover"
-msgstr "Планировать: добавление инструмента для настройки обложки книги"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:92
-msgid "Plan: addition of a gallery tool to manage images"
-msgstr "Планировать: добавление галереи для управления изображениями"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:93
-msgid "Write: right click on a suggestion to see its content"
-msgstr ""
-"Писать: щёлкните правой кнопкой мыши на предложении, чтобы увидеть его "
-"содержание"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:94
-msgid "Publish: export the manuscript as an epub file"
-msgstr "Публиковать: экспорт рукописи в файл ePub"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:103
-msgid "Addition of LanguageTool to provide content suggestions"
-msgstr "Добавление LanguageTool для предоставления предложений по содержанию"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:104
-msgid "Added styling options for the text (strong, emphasis)"
-msgstr "Добавлены параметры стиля для текста (жирный, акцент)"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:105
-msgid "Added preferences dialog to define preferences of the text editor"
-msgstr "Добавлено диалоговое окно управления настройками текстового редактора"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:114
-msgid "Fixed metadata for Flatpak"
-msgstr "Исправлены проблемы с Flatpak"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:123
-msgid "Added startup screen"
-msgstr "Добавлен экран запуска"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:124
-msgid "Fixed bug where icons would not re-style"
-msgstr "Исправлена проблема со стилем значков"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:133
-msgid "First public release of the code"
-msgstr "Первый публичный стабильный выпуск"
-
-#: scriptorium/application.py:85
+#: scriptorium/application.py:88
 msgid "Beta testing"
 msgstr "Бета тестирование"
-
-#: scriptorium/application.py:89
-msgid "Icon design"
-msgstr "Дизайн иконок"
 
 #. Translators: Replace "translator-credits" with your name/username,
 #. and optionally an email or URL.
@@ -204,12 +88,12 @@ msgstr "Добавить"
 #: scriptorium/dialogs/select_entities.blp:6
 #: scriptorium/dialogs/select_entities.blp:31
 #: scriptorium/dialogs/select_scenes.blp:6
-#: scriptorium/dialogs/select_scenes.blp:31 scriptorium/views/library.blp:64
+#: scriptorium/dialogs/select_scenes.blp:31 scriptorium/views/library.blp:65
 msgid "Cancel"
 msgstr "Отмена"
 
 #: scriptorium/dialogs/dialog_add.blp:12
-#: scriptorium/views/plan/editor_manuscript.blp:10
+#: scriptorium/views/plan/editor_manuscript.blp:11
 #: scriptorium/views/plan/editor_scenes_details.blp:19
 #: scriptorium/views/write/page.blp:23
 msgid "Summary"
@@ -239,63 +123,83 @@ msgstr "Восстановить предыдущую сессию"
 msgid "Open the last project when starting Scriptorium"
 msgstr "Открывать последний проект при запуске Scriptorium"
 
-#: scriptorium/dialogs/preferences.blp:30 scriptorium/views/editor.blp:5
+#: scriptorium/dialogs/preferences.blp:28
+msgid "Data directory"
+msgstr ""
+
+#: scriptorium/dialogs/preferences.blp:34
+msgid "Change storage location"
+msgstr ""
+
+#: scriptorium/dialogs/preferences.blp:43 scriptorium/views/editor.blp:5
 msgid "Editor"
 msgstr "Редактор"
 
-#: scriptorium/dialogs/preferences.blp:34
+#: scriptorium/dialogs/preferences.blp:47
 msgid "Preview"
 msgstr "Предпросмотр"
 
-#: scriptorium/dialogs/preferences.blp:55
+#: scriptorium/dialogs/preferences.blp:68
 msgid "Settings"
 msgstr "Параметры"
 
-#: scriptorium/dialogs/preferences.blp:58
+#: scriptorium/dialogs/preferences.blp:71
 msgid "Font"
 msgstr "Шрифт"
 
-#: scriptorium/dialogs/preferences.blp:59
+#: scriptorium/dialogs/preferences.blp:72
 msgid "The font used within the scene editor"
 msgstr "Шрифт, используемый в редакторе сцен"
 
-#: scriptorium/dialogs/preferences.blp:68
+#: scriptorium/dialogs/preferences.blp:81
 msgid "Select a font"
 msgstr "Выбрать шрифт"
 
-#: scriptorium/dialogs/preferences.blp:76
+#: scriptorium/dialogs/preferences.blp:89
 msgid "Line Height"
 msgstr "Высота строки"
 
-#: scriptorium/dialogs/preferences.blp:77
+#: scriptorium/dialogs/preferences.blp:90
 msgid "Adjust the space between lines"
 msgstr "Настроить расстояние между строками"
 
-#: scriptorium/dialogs/preferences.blp:87
+#: scriptorium/dialogs/preferences.blp:100
 msgid "Underline style"
 msgstr "Стиль подчёркивания"
 
-#: scriptorium/dialogs/preferences.blp:88
+#: scriptorium/dialogs/preferences.blp:101
 msgid "Adjust the style of the underlines"
 msgstr "Настроить стиль подчёркивания"
 
-#: scriptorium/dialogs/preferences.blp:90
+#: scriptorium/dialogs/preferences.blp:103
 msgid "single"
 msgstr "одинарное"
 
-#: scriptorium/dialogs/preferences.blp:90
+#: scriptorium/dialogs/preferences.blp:103
 msgid "double"
 msgstr "двойное"
 
-#: scriptorium/dialogs/preferences.blp:90
+#: scriptorium/dialogs/preferences.blp:103
 msgid "dashed"
 msgstr "пунктирное"
 
-#: scriptorium/dialogs/preferences.py:30
+#: scriptorium/dialogs/preferences.blp:113
+#, fuzzy
+#| msgid "Select story element"
+msgid "Select storage location"
+msgstr "Выбрать элемент истории"
+
+#: scriptorium/dialogs/preferences.py:32
+#, fuzzy
+#| msgid ""
+#| "<p>This is a <hint>placeholder text</hint> to <warning>select</"
+#| "warning>the font of the scene editor.</p><p>You can also see how "
+#| "<error>annotations</error> are shown and how wordswith an <em>emphasis</"
+#| "em> or noted as <strong>strong</strong> will appear.</p>"
 msgid ""
-"<p>This is a <hint>placeholder text</hint> to <warning>select</warning>the "
+"<p>This is a <hint>placeholder text</hint> to <warning>select</warning> the "
 "font of the scene editor.</p><p>You can also see how <error>annotations</"
-"error> are shown and how wordswith an <em>emphasis</em> or noted as "
+"error> are shown and how words with an <em>emphasis</em> or noted as "
 "<strong>strong</strong> will appear.</p>"
 msgstr ""
 "<p>Это <hint>пример текста</hint> для <warning>выбора</warning> шрифта "
@@ -342,32 +246,32 @@ msgstr "Доступные сцены"
 msgid "No scene available"
 msgstr "Нет доступных сцен"
 
-#: scriptorium/views/editor.blp:23 scriptorium/views/library.blp:23
+#: scriptorium/views/editor.blp:24 scriptorium/views/library.blp:24
 msgid "Main Menu"
 msgstr "Главное меню"
 
-#: scriptorium/views/editor.blp:33
+#: scriptorium/views/editor.blp:34
 msgid "Plan"
 msgstr "Планировать"
 
-#: scriptorium/views/editor.blp:40
+#: scriptorium/views/editor.blp:41
 msgid "Write"
 msgstr "Писать"
 
-#: scriptorium/views/editor.blp:47 scriptorium/views/publish/page.blp:53
+#: scriptorium/views/editor.blp:48 scriptorium/views/publish/page.blp:53
 #: scriptorium/views/publish/page.blp:54
 msgid "Publish"
 msgstr "Публиковать"
 
-#: scriptorium/views/editor.blp:65 scriptorium/views/library.blp:104
+#: scriptorium/views/editor.blp:66 scriptorium/views/library.blp:105
 msgid "Preferences"
 msgstr "Настройки"
 
-#: scriptorium/views/editor.blp:69 scriptorium/views/library.blp:108
+#: scriptorium/views/editor.blp:70 scriptorium/views/library.blp:109
 msgid "About Scriptorium"
 msgstr "О программе Scriptorium"
 
-#: scriptorium/views/editor.blp:77 scriptorium/views/plan/editor_images.blp:12
+#: scriptorium/views/editor.blp:78 scriptorium/views/plan/editor_images.blp:12
 msgid "Images"
 msgstr "Изображения"
 
@@ -375,7 +279,7 @@ msgstr "Изображения"
 msgid "Library"
 msgstr "Библиотека"
 
-#: scriptorium/views/library.blp:47
+#: scriptorium/views/library.blp:48
 msgid ""
 "Your data folder is empty, click on the button on the top left corner to "
 "create a first manuscript"
@@ -383,11 +287,11 @@ msgstr ""
 "Папка с данными пуста, нажмите на кнопку в верхнем левом углу, чтобы создать "
 "первую рукопись"
 
-#: scriptorium/views/library.blp:48
+#: scriptorium/views/library.blp:49
 msgid "Welcome to Scriptorium !"
 msgstr "Добро пожаловать в Scriptorium !"
 
-#: scriptorium/views/library.blp:65
+#: scriptorium/views/library.blp:66
 msgid "Migrate"
 msgstr "Перенести"
 
@@ -396,7 +300,7 @@ msgid "Menu"
 msgstr "Меню"
 
 #: scriptorium/views/plan/editor_entities.blp:5
-#: scriptorium/views/plan/editor_entities.py:40
+#: scriptorium/views/plan/editor_entities.py:42
 msgid "Story elements"
 msgstr "Элементы истории"
 
@@ -409,13 +313,21 @@ msgstr "Элементы"
 msgid "The character, places, and props of the story"
 msgstr "Персонажи, места и реквизит истории"
 
-#: scriptorium/views/plan/editor_entities.py:41
+#: scriptorium/views/plan/editor_entities.py:43
 msgid "Set the key elements of the story"
 msgstr "Определите ключевые элементы истории"
 
 #: scriptorium/views/plan/editor_images.blp:13
 msgid "These are all the images associated to your project"
 msgstr "Все изображения, связанные с вашим проектом"
+
+#: scriptorium/views/plan/editor_images.py:37
+msgid "Gallery of images used in the project"
+msgstr "Галерея изображений, используемых в проекте"
+
+#: scriptorium/views/plan/editor_images.py:38
+msgid "Gallery"
+msgstr "Галерея"
 
 #: scriptorium/views/plan/editor_images_item.blp:25
 msgid "Remove this image from the project"
@@ -425,45 +337,49 @@ msgstr "Удалить это изображение из проекта"
 msgid "Use this image as cover"
 msgstr "Использовать это изображение как обложку"
 
-#: scriptorium/views/plan/editor_images.py:33
-msgid "Gallery of images used in the project"
-msgstr "Галерея изображений, используемых в проекте"
-
-#: scriptorium/views/plan/editor_images.py:34
-msgid "Gallery"
-msgstr "Галерея"
-
-#: scriptorium/views/plan/editor_manuscript.blp:20
+#: scriptorium/views/plan/editor_manuscript.blp:21
 #: scriptorium/views/plan/editor_scenes_details.blp:29
 msgid "Identifier"
 msgstr "Идентификатор"
 
-#: scriptorium/views/plan/editor_manuscript.blp:28
+#: scriptorium/views/plan/editor_manuscript.blp:29
 #: scriptorium/views/plan/editor_scenes_details.blp:37
 #: scriptorium/views/write/page.blp:30
 msgid "Title"
 msgstr "Название"
 
-#: scriptorium/views/plan/editor_manuscript.blp:32
+#: scriptorium/views/plan/editor_manuscript.blp:33
 #: scriptorium/views/plan/editor_scenes_details.blp:41
 msgid "Synopsis"
 msgstr "Синопсис"
 
-#: scriptorium/views/plan/editor_manuscript.blp:38
+#: scriptorium/views/plan/editor_manuscript.blp:45
+msgid "Language"
+msgstr ""
+
+#: scriptorium/views/plan/editor_manuscript.blp:62
 msgid "Cover"
 msgstr "Обложка"
 
-#: scriptorium/views/plan/editor_manuscript.blp:60
+#: scriptorium/views/plan/editor_manuscript.blp:84
 msgid "No cover selected"
 msgstr "Обложка не выбрана"
 
-#: scriptorium/views/plan/editor_manuscript.py:36
+#: scriptorium/views/plan/editor_manuscript.py:95
 msgid "Description"
 msgstr "Описание"
 
-#: scriptorium/views/plan/editor_manuscript.py:37
+#: scriptorium/views/plan/editor_manuscript.py:96
 msgid "Edit the information about the manuscript"
 msgstr "Редактирование информации о рукописи"
+
+#: scriptorium/views/plan/editor_manuscript.py:142
+msgid "Import a new cover"
+msgstr ""
+
+#: scriptorium/views/plan/editor_manuscript.py:144
+msgid "Remove cover"
+msgstr ""
 
 #: scriptorium/views/plan/editor_overview.blp:12
 msgid "Overview"
@@ -473,11 +389,11 @@ msgstr "Обзор"
 msgid "Outline of the story per chapters and scenes"
 msgstr "План истории по главам и сценам"
 
-#: scriptorium/views/plan/editor_overview.py:35
+#: scriptorium/views/plan/editor_overview.py:38
 msgid "Outline"
 msgstr "План"
 
-#: scriptorium/views/plan/editor_overview.py:36
+#: scriptorium/views/plan/editor_overview.py:39
 msgid "Overview of all the content"
 msgstr "Обзор всего содержимого"
 
@@ -493,43 +409,43 @@ msgstr "Список всех сцен в вашем проекте"
 msgid "Add a first scene and start writing"
 msgstr "Добавьте первую сцену и начните писать"
 
+#: scriptorium/views/plan/editor_scenes.py:44
+msgid "Scenes list"
+msgstr "Список сцен"
+
+#: scriptorium/views/plan/editor_scenes.py:45
+msgid "Edit the content of the scenes"
+msgstr "Редактирование содержимого сцен"
+
 #: scriptorium/views/plan/editor_scenes_details.blp:57
 msgid "Connect story elements ..."
 msgstr "Связать элементы истории ..."
 
-#: scriptorium/views/plan/editor_scenes.py:41
-msgid "Scenes list"
-msgstr "Список сцен"
-
-#: scriptorium/views/plan/editor_scenes.py:42
-msgid "Edit the content of the scenes"
-msgstr "Редактирование содержимого сцен"
-
 #. Manuscript
-#: scriptorium/views/plan/page.py:36
+#: scriptorium/views/plan/page.py:39
 msgid "Manuscript"
 msgstr "Рукопись"
 
 #. Background research
 #. Writing goals
 #. Story elements
-#: scriptorium/views/plan/page.py:42
+#: scriptorium/views/plan/page.py:44
 msgid "Story line"
 msgstr "Сюжетная линия"
 
 #. Time line
 #. Plot lines
 #. Special pages
-#: scriptorium/views/plan/page.py:50
+#: scriptorium/views/plan/page.py:51
 msgid "Additional resources"
 msgstr "Дополнительные ресурсы"
 
 #: scriptorium/views/write/navigation.blp:32
-#: scriptorium/views/write/navigation.py:107
+#: scriptorium/views/write/navigation.py:118
 msgid "Add new Scene"
 msgstr "Добавить новую Сцену"
 
-#: scriptorium/views/write/navigation.py:111
+#: scriptorium/views/write/navigation.py:122
 msgid "Add new Chapter"
 msgstr "Добавить новую Главу"
 
@@ -583,3 +499,95 @@ msgstr "Светлая тема"
 #: scriptorium/widgets/theme_selector.blp:59
 msgid "Dark style"
 msgstr "Тёмная тема"
+
+#~ msgid ""
+#~ "Scriptorium is a text editor coupled with a planning tool and a "
+#~ "publishing tool. The objective is to provide writers with a simple and "
+#~ "complete environment to plan, write and publish e-books."
+#~ msgstr ""
+#~ "Scriptorium — это текстовый редактор, объединённый с инструментом "
+#~ "планирования и публикации. Цель — предоставить писателям простую и полную "
+#~ "среду для планирования, написания и публикации электронных книг."
+
+#~ msgid "Scriptorium features are organised around three facets:"
+#~ msgstr "Возможности Scriptorium организованы вокруг трёх аспектов:"
+
+#~ msgid "Plan the list of scenes and story elements of the manuscript."
+#~ msgstr "Планируйте сцены и элементы истории рукописи."
+
+#~ msgid "Write the content of the scenes with a text focused editor."
+#~ msgstr "Пишите содержимое сцен в редакторе, сфокусированном на тексте."
+
+#~ msgid "Publish your manuscript as an epub after previewing it."
+#~ msgstr ""
+#~ "Публикуйте вашу рукопись в формате ePub после предварительного просмотра."
+
+#~ msgid "In addition, some general features are:"
+#~ msgstr "Кроме того, присутствуют следующие общие возможности:"
+
+#~ msgid "Dark mode"
+#~ msgstr "Тёмная тема"
+
+#~ msgid "Versioning of scenes managed via Git"
+#~ msgstr "Управление версиями сцен через Git"
+
+#~ msgid "Back-end using plain text YAML and HTML files"
+#~ msgstr ""
+#~ "Обработка данных внутри программы с использованием файлов YAML и HTML"
+
+#~ msgid "Release description"
+#~ msgstr "Описание версии"
+
+#~ msgid "Update to Gnome 49"
+#~ msgstr "Обновление для Gnome 49"
+
+#~ msgid "Clamp the text editor to a usable width"
+#~ msgstr "Настройте текстовый редактор под удобную ширину"
+
+#~ msgid "Fix regression in Write"
+#~ msgstr "Исправление регрессии в разделе «Писать»"
+
+#~ msgid "Re-design of the interface around 3 main facets (Plan/Write/Publish)"
+#~ msgstr ""
+#~ "Реорганизация интерфейса вокруг 3 основных аспектов (Планировать/Писать/"
+#~ "Публиковать)"
+
+#~ msgid "Plan: addition of a tool to set the book cover"
+#~ msgstr "Планировать: добавление инструмента для настройки обложки книги"
+
+#~ msgid "Plan: addition of a gallery tool to manage images"
+#~ msgstr "Планировать: добавление галереи для управления изображениями"
+
+#~ msgid "Write: right click on a suggestion to see its content"
+#~ msgstr ""
+#~ "Писать: щёлкните правой кнопкой мыши на предложении, чтобы увидеть его "
+#~ "содержание"
+
+#~ msgid "Publish: export the manuscript as an epub file"
+#~ msgstr "Публиковать: экспорт рукописи в файл ePub"
+
+#~ msgid "Addition of LanguageTool to provide content suggestions"
+#~ msgstr ""
+#~ "Добавление LanguageTool для предоставления предложений по содержанию"
+
+#~ msgid "Added styling options for the text (strong, emphasis)"
+#~ msgstr "Добавлены параметры стиля для текста (жирный, акцент)"
+
+#~ msgid "Added preferences dialog to define preferences of the text editor"
+#~ msgstr ""
+#~ "Добавлено диалоговое окно управления настройками текстового редактора"
+
+#~ msgid "Fixed metadata for Flatpak"
+#~ msgstr "Исправлены проблемы с Flatpak"
+
+#~ msgid "Added startup screen"
+#~ msgstr "Добавлен экран запуска"
+
+#~ msgid "Fixed bug where icons would not re-style"
+#~ msgstr "Исправлена проблема со стилем значков"
+
+#~ msgid "First public release of the code"
+#~ msgstr "Первый публичный стабильный выпуск"
+
+#~ msgid "Icon design"
+#~ msgstr "Дизайн иконок"
