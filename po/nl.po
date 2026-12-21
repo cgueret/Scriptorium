@@ -3,14 +3,16 @@
 # This file is distributed under the same license as the scriptorium package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
 #
+#: scriptorium/dialogs/preferences.blp:29
 msgid ""
 msgstr ""
 "Project-Id-Version: scriptorium\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-22 10:36+0000\n"
+"POT-Creation-Date: 2026-12-21 08:39+0100\n"
 "PO-Revision-Date: 2025-12-22 10:36+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Dutch <nl@li.org>\n"
+"Language-Team: Dutch <https://hosted.weblate.org/projects/scriptorium/"
+"scriptorium/nl/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -42,47 +44,9 @@ msgstr "Gebruik de lichte of donkere variant van het GTK-thema"
 msgid "Design and write manuscripts"
 msgstr "Ontwerp en schrijf manuscripten"
 
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:10
-msgid ""
-"Scriptorium is a text editor coupled with a planning tool and a publishing "
-"tool. The objective is to provide writers with a simple and complete "
-"environment to plan, write and publish e-books."
+#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:28
+msgid "Christophe Guéret"
 msgstr ""
-"Scriptorium is een teksteditor gecombineerd met een planningstool en een "
-"uitgavetool. Het doel is om schrijvers te voorzien van een eenvoudige en "
-"complete omgeving om e-books te plannen, schrijven en publiceren."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:13
-msgid "Scriptorium features are organised around three facets:"
-msgstr "De functies van Scriptorium zijn georganiseerd rond drie aspecten:"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:15
-msgid "Plan the list of scenes and story elements of the manuscript."
-msgstr "Plan de lijst met scènes en verhaalelementen van het manuscript."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:16
-msgid "Write the content of the scenes with a text focused editor."
-msgstr "Schrijf de inhoud van de scènes met een op tekst gefocuste editor."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:17
-msgid "Publish your manuscript as an epub after previewing it."
-msgstr "Publiceer je manuscript als een epub na het voorbeeld te hebben bekeken."
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:19
-msgid "In addition, some general features are:"
-msgstr "Daarnaast zijn er enkele algemene functies:"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:21
-msgid "Dark mode"
-msgstr "Donkere modus"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:22
-msgid "Versioning of scenes managed via Git"
-msgstr "Versiebeheer van scènes beheerd via Git"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:23
-msgid "Back-end using plain text YAML and HTML files"
-msgstr "Back-end met platte tekst YAML en HTML-bestanden"
 
 #: data/io.github.cgueret.Scriptorium.metainfo.xml.in:49
 msgid "Plan the content of the manuscript"
@@ -100,83 +64,9 @@ msgstr "Schrijf en herschik de scènes (donkere modus)"
 msgid "Preview and publish the manuscript as an epub file"
 msgstr "Bekijk een voorbeeld en publiceer het manuscript als een epub-bestand"
 
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:69
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:79
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:88
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:101
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:112
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:121
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:131
-msgid "Release description"
-msgstr "Uitgavebeschrijving"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:71
-msgid "Update to Gnome 49"
-msgstr "Update naar Gnome 49"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:72
-msgid "Clamp the text editor to a usable width"
-msgstr "Beperk de teksteditor tot een bruikbare breedte"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:81
-msgid "Fix regression in Write"
-msgstr "Fix de regressie in Schrijf"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:90
-msgid "Re-design of the interface around 3 main facets (Plan/Write/Publish)"
-msgstr "Herontwerp van de interface rond 3 hoofdaspecten (Plan/Schrijf/Publiceer)"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:91
-msgid "Plan: addition of a tool to set the book cover"
-msgstr "Plan: toevoeging van een tool om de boekomslag in te stellen"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:92
-msgid "Plan: addition of a gallery tool to manage images"
-msgstr "Plan: toevoeging van een galerietool om afbeeldingen te beheren"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:93
-msgid "Write: right click on a suggestion to see its content"
-msgstr "Schrijf: rechtsklik op een suggestie om de inhoud te bekijken"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:94
-msgid "Publish: export the manuscript as an epub file"
-msgstr "Publiceer: exporteer het manuscript als een epub-bestand"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:103
-msgid "Addition of LanguageTool to provide content suggestions"
-msgstr "Toevoeging van LanguageTool om inhoudssuggesties te bieden"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:104
-msgid "Added styling options for the text (strong, emphasis)"
-msgstr "Toegevoegde stijlopties voor de tekst (sterk, nadruk)"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:105
-msgid "Added preferences dialog to define preferences of the text editor"
-msgstr "Toegevoegd voorkeurendialoog om de voorkeuren van de teksteditor te definiëren"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:114
-msgid "Fixed metadata for Flatpak"
-msgstr "Gecorrigeerde metadata voor Flatpak"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:123
-msgid "Added startup screen"
-msgstr "Toegevoegd opstartscherm"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:124
-msgid "Fixed bug where icons would not re-style"
-msgstr "Opgeloste bug waardoor pictogrammen niet opnieuw gestyled werden"
-
-#: data/io.github.cgueret.Scriptorium.metainfo.xml.in:133
-msgid "First public release of the code"
-msgstr "Eerste openbare release van de code"
-
-#: scriptorium/application.py:85
+#: scriptorium/application.py:88
 msgid "Beta testing"
 msgstr "Beta-testen"
-
-#: scriptorium/application.py:89
-msgid "Icon design"
-msgstr "Pictogramontwerp"
 
 #. Translators: Replace "translator-credits" with your name/username,
 #. and optionally an email or URL.
@@ -192,12 +82,12 @@ msgstr "Toevoegen"
 #: scriptorium/dialogs/select_entities.blp:6
 #: scriptorium/dialogs/select_entities.blp:31
 #: scriptorium/dialogs/select_scenes.blp:6
-#: scriptorium/dialogs/select_scenes.blp:31 scriptorium/views/library.blp:64
+#: scriptorium/dialogs/select_scenes.blp:31 scriptorium/views/library.blp:65
 msgid "Cancel"
 msgstr "Annuleren"
 
 #: scriptorium/dialogs/dialog_add.blp:12
-#: scriptorium/views/plan/editor_manuscript.blp:10
+#: scriptorium/views/plan/editor_manuscript.blp:11
 #: scriptorium/views/plan/editor_scenes_details.blp:19
 #: scriptorium/views/write/page.blp:23
 msgid "Summary"
@@ -227,70 +117,89 @@ msgstr "Herstel vorige sessie"
 msgid "Open the last project when starting Scriptorium"
 msgstr "Open het laatste project bij het starten van Scriptorium"
 
-#: scriptorium/dialogs/preferences.blp:30 scriptorium/views/editor.blp:5
+#: scriptorium/dialogs/preferences.blp:28
+msgid "Data directory"
+msgstr ""
+
+#: scriptorium/dialogs/preferences.blp:34
+msgid "Change storage location"
+msgstr ""
+
+#: scriptorium/dialogs/preferences.blp:43 scriptorium/views/editor.blp:5
 msgid "Editor"
 msgstr "Editor"
 
-#: scriptorium/dialogs/preferences.blp:34
+#: scriptorium/dialogs/preferences.blp:47
 msgid "Preview"
 msgstr "Voorbeeld"
 
-#: scriptorium/dialogs/preferences.blp:55
+#: scriptorium/dialogs/preferences.blp:68
 msgid "Settings"
 msgstr "Instellingen"
 
-#: scriptorium/dialogs/preferences.blp:58
+#: scriptorium/dialogs/preferences.blp:71
 msgid "Font"
 msgstr "Lettertype"
 
-#: scriptorium/dialogs/preferences.blp:59
+#: scriptorium/dialogs/preferences.blp:72
 msgid "The font used within the scene editor"
 msgstr "Het lettertype dat in de scèneeditor wordt gebruikt"
 
-#: scriptorium/dialogs/preferences.blp:68
+#: scriptorium/dialogs/preferences.blp:81
 msgid "Select a font"
 msgstr "Selecteer een lettertype"
 
-#: scriptorium/dialogs/preferences.blp:76
+#: scriptorium/dialogs/preferences.blp:89
 msgid "Line Height"
 msgstr "Regelhoogte"
 
-#: scriptorium/dialogs/preferences.blp:77
+#: scriptorium/dialogs/preferences.blp:90
 msgid "Adjust the space between lines"
 msgstr "Pas de ruimte tussen regels aan"
 
-#: scriptorium/dialogs/preferences.blp:87
+#: scriptorium/dialogs/preferences.blp:100
 msgid "Underline style"
 msgstr "Onderstrepingsstijl"
 
-#: scriptorium/dialogs/preferences.blp:88
+#: scriptorium/dialogs/preferences.blp:101
 msgid "Adjust the style of the underlines"
 msgstr "Pas de stijl van de onderstrepingen aan"
 
-#: scriptorium/dialogs/preferences.blp:90
+#: scriptorium/dialogs/preferences.blp:103
 msgid "single"
 msgstr "enkel"
 
-#: scriptorium/dialogs/preferences.blp:90
+#: scriptorium/dialogs/preferences.blp:103
 msgid "double"
 msgstr "dubbel"
 
-#: scriptorium/dialogs/preferences.blp:90
+#: scriptorium/dialogs/preferences.blp:103
 msgid "dashed"
 msgstr "gestippeld"
 
-#: scriptorium/dialogs/preferences.py:30
+#: scriptorium/dialogs/preferences.blp:113
+#, fuzzy
+#| msgid "Select story element"
+msgid "Select storage location"
+msgstr "Selecteer verhaalelement"
+
+#: scriptorium/dialogs/preferences.py:32
+#, fuzzy
+#| msgid ""
+#| "<p>This is a <hint>placeholder text</hint> to <warning>select</"
+#| "warning>the font of the scene editor.</p><p>You can also see how "
+#| "<error>annotations</error> are shown and how wordswith an <em>emphasis</"
+#| "em> or noted as <strong>strong</strong> will appear.</p>"
 msgid ""
-"<p>This is a <hint>placeholder text</hint> to <warning>select</warning>the "
+"<p>This is a <hint>placeholder text</hint> to <warning>select</warning> the "
 "font of the scene editor.</p><p>You can also see how <error>annotations</"
-"error> are shown and how wordswith an <em>emphasis</em> or noted as "
+"error> are shown and how words with an <em>emphasis</em> or noted as "
 "<strong>strong</strong> will appear.</p>"
 msgstr ""
 "<p>Dit is een <hint>plaatsaanduidingstekst</hint> om het lettertype van de "
 "scèneeditor te <warning>selecteren</warning>.</p><p>Je kunt ook zien hoe "
-"<error>annotaties</error> worden weergegeven en hoe woorden met "
-"<em>nadruk</em> of gemarkeerd als <strong>sterk</strong> zullen verschijnen.</"
-"p>"
+"<error>annotaties</error> worden weergegeven en hoe woorden met <em>nadruk</"
+"em> of gemarkeerd als <strong>sterk</strong> zullen verschijnen.</p>"
 
 #: scriptorium/dialogs/select_entities.blp:5
 #: scriptorium/dialogs/select_entities.blp:32
@@ -301,7 +210,8 @@ msgstr "Klaar"
 
 #: scriptorium/dialogs/select_entities.blp:7
 msgid "Select the element you would like to use and validate when done"
-msgstr "Selecteer het element dat u wilt gebruiken en valideer wanneer u klaar bent"
+msgstr ""
+"Selecteer het element dat u wilt gebruiken en valideer wanneer u klaar bent"
 
 #: scriptorium/dialogs/select_entities.blp:8
 msgid "Select story element"
@@ -317,7 +227,8 @@ msgstr "Geen elementen meer beschikbaar"
 
 #: scriptorium/dialogs/select_scenes.blp:7
 msgid "Select the scene you would like to use and validate when done"
-msgstr "Selecteer de scène die u wilt gebruiken en valideer wanneer u klaar bent"
+msgstr ""
+"Selecteer de scène die u wilt gebruiken en valideer wanneer u klaar bent"
 
 #: scriptorium/dialogs/select_scenes.blp:8
 msgid "Select scenes"
@@ -331,32 +242,32 @@ msgstr "Beschikbare scènes"
 msgid "No scene available"
 msgstr "Geen scène beschikbaar"
 
-#: scriptorium/views/editor.blp:23 scriptorium/views/library.blp:23
+#: scriptorium/views/editor.blp:24 scriptorium/views/library.blp:24
 msgid "Main Menu"
 msgstr "Hoofdmenu"
 
-#: scriptorium/views/editor.blp:33
+#: scriptorium/views/editor.blp:34
 msgid "Plan"
 msgstr "Plan"
 
-#: scriptorium/views/editor.blp:40
+#: scriptorium/views/editor.blp:41
 msgid "Write"
 msgstr "Schrijf"
 
-#: scriptorium/views/editor.blp:47 scriptorium/views/publish/page.blp:53
+#: scriptorium/views/editor.blp:48 scriptorium/views/publish/page.blp:53
 #: scriptorium/views/publish/page.blp:54
 msgid "Publish"
 msgstr "Publiceer"
 
-#: scriptorium/views/editor.blp:65 scriptorium/views/library.blp:104
+#: scriptorium/views/editor.blp:66 scriptorium/views/library.blp:105
 msgid "Preferences"
 msgstr "Voorkeuren"
 
-#: scriptorium/views/editor.blp:69 scriptorium/views/library.blp:108
+#: scriptorium/views/editor.blp:70 scriptorium/views/library.blp:109
 msgid "About Scriptorium"
 msgstr "Over Scriptorium"
 
-#: scriptorium/views/editor.blp:77 scriptorium/views/plan/editor_images.blp:12
+#: scriptorium/views/editor.blp:78 scriptorium/views/plan/editor_images.blp:12
 msgid "Images"
 msgstr "Afbeeldingen"
 
@@ -364,7 +275,7 @@ msgstr "Afbeeldingen"
 msgid "Library"
 msgstr "Bibliotheek"
 
-#: scriptorium/views/library.blp:47
+#: scriptorium/views/library.blp:48
 msgid ""
 "Your data folder is empty, click on the button on the top left corner to "
 "create a first manuscript"
@@ -372,11 +283,11 @@ msgstr ""
 "Uw gegevensmap is leeg, klik op de knop linksboven om een eerste manuscript "
 "te maken"
 
-#: scriptorium/views/library.blp:48
+#: scriptorium/views/library.blp:49
 msgid "Welcome to Scriptorium !"
 msgstr "Welkom bij Scriptorium !"
 
-#: scriptorium/views/library.blp:65
+#: scriptorium/views/library.blp:66
 msgid "Migrate"
 msgstr "Migreer"
 
@@ -385,7 +296,7 @@ msgid "Menu"
 msgstr "Menu"
 
 #: scriptorium/views/plan/editor_entities.blp:5
-#: scriptorium/views/plan/editor_entities.py:40
+#: scriptorium/views/plan/editor_entities.py:42
 msgid "Story elements"
 msgstr "Verhaalelementen"
 
@@ -398,13 +309,21 @@ msgstr "Elementen"
 msgid "The character, places, and props of the story"
 msgstr "De personages, plaatsen en voorwerpen van het verhaal"
 
-#: scriptorium/views/plan/editor_entities.py:41
+#: scriptorium/views/plan/editor_entities.py:43
 msgid "Set the key elements of the story"
 msgstr "Stel de belangrijkste elementen van het verhaal in"
 
 #: scriptorium/views/plan/editor_images.blp:13
 msgid "These are all the images associated to your project"
 msgstr "Dit zijn alle afbeeldingen die aan uw project zijn gekoppeld"
+
+#: scriptorium/views/plan/editor_images.py:37
+msgid "Gallery of images used in the project"
+msgstr "Galerie van afbeeldingen die in het project worden gebruikt"
+
+#: scriptorium/views/plan/editor_images.py:38
+msgid "Gallery"
+msgstr "Galerie"
 
 #: scriptorium/views/plan/editor_images_item.blp:25
 msgid "Remove this image from the project"
@@ -414,45 +333,49 @@ msgstr "Verwijder deze afbeelding uit het project"
 msgid "Use this image as cover"
 msgstr "Gebruik deze afbeelding als omslag"
 
-#: scriptorium/views/plan/editor_images.py:33
-msgid "Gallery of images used in the project"
-msgstr "Galerie van afbeeldingen die in het project worden gebruikt"
-
-#: scriptorium/views/plan/editor_images.py:34
-msgid "Gallery"
-msgstr "Galerie"
-
-#: scriptorium/views/plan/editor_manuscript.blp:20
+#: scriptorium/views/plan/editor_manuscript.blp:21
 #: scriptorium/views/plan/editor_scenes_details.blp:29
 msgid "Identifier"
 msgstr "Identificatie"
 
-#: scriptorium/views/plan/editor_manuscript.blp:28
+#: scriptorium/views/plan/editor_manuscript.blp:29
 #: scriptorium/views/plan/editor_scenes_details.blp:37
 #: scriptorium/views/write/page.blp:30
 msgid "Title"
 msgstr "Titel"
 
-#: scriptorium/views/plan/editor_manuscript.blp:32
+#: scriptorium/views/plan/editor_manuscript.blp:33
 #: scriptorium/views/plan/editor_scenes_details.blp:41
 msgid "Synopsis"
 msgstr "Synopsis"
 
-#: scriptorium/views/plan/editor_manuscript.blp:38
+#: scriptorium/views/plan/editor_manuscript.blp:45
+msgid "Language"
+msgstr ""
+
+#: scriptorium/views/plan/editor_manuscript.blp:62
 msgid "Cover"
 msgstr "Omslag"
 
-#: scriptorium/views/plan/editor_manuscript.blp:60
+#: scriptorium/views/plan/editor_manuscript.blp:84
 msgid "No cover selected"
 msgstr "Geen omslag geselecteerd"
 
-#: scriptorium/views/plan/editor_manuscript.py:36
+#: scriptorium/views/plan/editor_manuscript.py:95
 msgid "Description"
 msgstr "Beschrijving"
 
-#: scriptorium/views/plan/editor_manuscript.py:37
+#: scriptorium/views/plan/editor_manuscript.py:96
 msgid "Edit the information about the manuscript"
 msgstr "Bewerk de informatie over het manuscript"
+
+#: scriptorium/views/plan/editor_manuscript.py:142
+msgid "Import a new cover"
+msgstr ""
+
+#: scriptorium/views/plan/editor_manuscript.py:144
+msgid "Remove cover"
+msgstr ""
 
 #: scriptorium/views/plan/editor_overview.blp:12
 msgid "Overview"
@@ -462,11 +385,11 @@ msgstr "Overzicht"
 msgid "Outline of the story per chapters and scenes"
 msgstr "Overzicht van het verhaal per hoofdstukken en scènes"
 
-#: scriptorium/views/plan/editor_overview.py:35
+#: scriptorium/views/plan/editor_overview.py:38
 msgid "Outline"
 msgstr "Overzicht"
 
-#: scriptorium/views/plan/editor_overview.py:36
+#: scriptorium/views/plan/editor_overview.py:39
 msgid "Overview of all the content"
 msgstr "Overzicht van alle inhoud"
 
@@ -482,43 +405,43 @@ msgstr "Dit is de lijst met alle scènes in uw project"
 msgid "Add a first scene and start writing"
 msgstr "Voeg een eerste scène toe en begin met schrijven"
 
+#: scriptorium/views/plan/editor_scenes.py:44
+msgid "Scenes list"
+msgstr "Scèneslijst"
+
+#: scriptorium/views/plan/editor_scenes.py:45
+msgid "Edit the content of the scenes"
+msgstr "Bewerk de inhoud van de scènes"
+
 #: scriptorium/views/plan/editor_scenes_details.blp:57
 msgid "Connect story elements ..."
 msgstr "Verbind verhaalelementen ..."
 
-#: scriptorium/views/plan/editor_scenes.py:41
-msgid "Scenes list"
-msgstr "Scèneslijst"
-
-#: scriptorium/views/plan/editor_scenes.py:42
-msgid "Edit the content of the scenes"
-msgstr "Bewerk de inhoud van de scènes"
-
 #. Manuscript
-#: scriptorium/views/plan/page.py:36
+#: scriptorium/views/plan/page.py:39
 msgid "Manuscript"
 msgstr "Manuscript"
 
 #. Background research
 #. Writing goals
 #. Story elements
-#: scriptorium/views/plan/page.py:42
+#: scriptorium/views/plan/page.py:44
 msgid "Story line"
 msgstr "Verhaallijn"
 
 #. Time line
 #. Plot lines
 #. Special pages
-#: scriptorium/views/plan/page.py:50
+#: scriptorium/views/plan/page.py:51
 msgid "Additional resources"
 msgstr "Aanvullende bronnen"
 
 #: scriptorium/views/write/navigation.blp:32
-#: scriptorium/views/write/navigation.py:107
+#: scriptorium/views/write/navigation.py:118
 msgid "Add new Scene"
 msgstr "Nieuwe scène toevoegen"
 
-#: scriptorium/views/write/navigation.py:111
+#: scriptorium/views/write/navigation.py:122
 msgid "Add new Chapter"
 msgstr "Nieuw hoofdstuk toevoegen"
 
@@ -572,3 +495,91 @@ msgstr "Lichte stijl"
 #: scriptorium/widgets/theme_selector.blp:59
 msgid "Dark style"
 msgstr "Donkere stijl"
+
+#~ msgid ""
+#~ "Scriptorium is a text editor coupled with a planning tool and a "
+#~ "publishing tool. The objective is to provide writers with a simple and "
+#~ "complete environment to plan, write and publish e-books."
+#~ msgstr ""
+#~ "Scriptorium is een teksteditor gecombineerd met een planningstool en een "
+#~ "uitgavetool. Het doel is om schrijvers te voorzien van een eenvoudige en "
+#~ "complete omgeving om e-books te plannen, schrijven en publiceren."
+
+#~ msgid "Scriptorium features are organised around three facets:"
+#~ msgstr "De functies van Scriptorium zijn georganiseerd rond drie aspecten:"
+
+#~ msgid "Plan the list of scenes and story elements of the manuscript."
+#~ msgstr "Plan de lijst met scènes en verhaalelementen van het manuscript."
+
+#~ msgid "Write the content of the scenes with a text focused editor."
+#~ msgstr "Schrijf de inhoud van de scènes met een op tekst gefocuste editor."
+
+#~ msgid "Publish your manuscript as an epub after previewing it."
+#~ msgstr ""
+#~ "Publiceer je manuscript als een epub na het voorbeeld te hebben bekeken."
+
+#~ msgid "In addition, some general features are:"
+#~ msgstr "Daarnaast zijn er enkele algemene functies:"
+
+#~ msgid "Dark mode"
+#~ msgstr "Donkere modus"
+
+#~ msgid "Versioning of scenes managed via Git"
+#~ msgstr "Versiebeheer van scènes beheerd via Git"
+
+#~ msgid "Back-end using plain text YAML and HTML files"
+#~ msgstr "Back-end met platte tekst YAML en HTML-bestanden"
+
+#~ msgid "Release description"
+#~ msgstr "Uitgavebeschrijving"
+
+#~ msgid "Update to Gnome 49"
+#~ msgstr "Update naar Gnome 49"
+
+#~ msgid "Clamp the text editor to a usable width"
+#~ msgstr "Beperk de teksteditor tot een bruikbare breedte"
+
+#~ msgid "Fix regression in Write"
+#~ msgstr "Fix de regressie in Schrijf"
+
+#~ msgid "Re-design of the interface around 3 main facets (Plan/Write/Publish)"
+#~ msgstr ""
+#~ "Herontwerp van de interface rond 3 hoofdaspecten (Plan/Schrijf/Publiceer)"
+
+#~ msgid "Plan: addition of a tool to set the book cover"
+#~ msgstr "Plan: toevoeging van een tool om de boekomslag in te stellen"
+
+#~ msgid "Plan: addition of a gallery tool to manage images"
+#~ msgstr "Plan: toevoeging van een galerietool om afbeeldingen te beheren"
+
+#~ msgid "Write: right click on a suggestion to see its content"
+#~ msgstr "Schrijf: rechtsklik op een suggestie om de inhoud te bekijken"
+
+#~ msgid "Publish: export the manuscript as an epub file"
+#~ msgstr "Publiceer: exporteer het manuscript als een epub-bestand"
+
+#~ msgid "Addition of LanguageTool to provide content suggestions"
+#~ msgstr "Toevoeging van LanguageTool om inhoudssuggesties te bieden"
+
+#~ msgid "Added styling options for the text (strong, emphasis)"
+#~ msgstr "Toegevoegde stijlopties voor de tekst (sterk, nadruk)"
+
+#~ msgid "Added preferences dialog to define preferences of the text editor"
+#~ msgstr ""
+#~ "Toegevoegd voorkeurendialoog om de voorkeuren van de teksteditor te "
+#~ "definiëren"
+
+#~ msgid "Fixed metadata for Flatpak"
+#~ msgstr "Gecorrigeerde metadata voor Flatpak"
+
+#~ msgid "Added startup screen"
+#~ msgstr "Toegevoegd opstartscherm"
+
+#~ msgid "Fixed bug where icons would not re-style"
+#~ msgstr "Opgeloste bug waardoor pictogrammen niet opnieuw gestyled werden"
+
+#~ msgid "First public release of the code"
+#~ msgstr "Eerste openbare release van de code"
+
+#~ msgid "Icon design"
+#~ msgstr "Pictogramontwerp"
